@@ -67,7 +67,7 @@ _Sex_:
   * If user's physicalActivityLevel is **less than** the recommended amount, provide "Exercise More" as option.
   * If user's dailySodiumIntake is **more than** the recommended amount, provided "Reduce Sodium Intake" as option.
   * Else, provide message that user currently meets recommended amount of exercise and sodium intake, but can choose a goal to continue to work on. Provide both options. 
-* User chooses one goal from available options.
+* User chooses one AssessmentGoal from available options.
 
 _Recommended Daily Sodium based on age_: 
   
@@ -84,6 +84,8 @@ For Adults 18+ – 150 minutes
 
 
 # US#4.2: User Build Profile (recurring)
+
+** User is now provided static set of AssessmentItems relating to InterventionGoal
 
 # US#5: Notify User of Tasks
 
