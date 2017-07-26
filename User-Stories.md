@@ -2,21 +2,28 @@
 
 # US#2: User Registration (Proiority #1)
 
-* A user opens application, is presented with Log In or Sign Up. 
+* A user opens application, is presented with Log In or Sign Up, or Forgot Password. 
 * A new user will continue to Sign Up page by pressing the corresponding button.
 * The user will enter a Username, Password, and Email Address they would like to use to create an account.
   * If Username and Email Address provided are unique and not associated with another account, a new User account will be created with the corresponding Username, Password, and Email Address. User will be logged in and taken to Build Profile page.
-* If the Username or Email Address is already registered to an existing account, the user will be informed of this and asked to try again. 
+  * If the Username or Email Address is already registered to an existing account, the user will be informed of this and asked to try again. 
 
 # US#3: User Login (Proiority #1)
-* A user opens application, is presented with Log In or Sign Up.
-An preexisting User will enter their Username and Password into the provided fields and press the "Log In" button.
-* If Username and Password correspond to an existing account, User is logged in and will be take to Home page. 
-
+* A user opens application, is presented with Log In or Sign Up, or Forgot Password.
+* An preexisting User will enter their Username and Password into the provided fields and press the "Log In" button.
+  * If Username and Password correspond to an existing account, User is logged in and will be take to Home page.
+  * If Username and Password do not match existing account, user will be informed of this and asked to try again.
 
 # US#3.1: Forgot Password
+* A user opens application, is presented with Log In or Sign Up, or Forgot Password.
+* If existing user has forgotten login password, they press the corresponding button. 
+* User is asked to provide email.
+  * If Email Address corresponds to that of a user account, an email is sent to that address with instructions on how to reset User Password.
+  * If Email Address does not correspond to existing account, user is informed of same and asked to try again.
 
 # US#4: User Build Profile (static)
+
+
 
 
 # US#4.1: User Build Profile (recurring)
