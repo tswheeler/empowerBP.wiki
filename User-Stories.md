@@ -23,7 +23,23 @@
 
 # US#4: User Build Profile (static)
 
+* After Signup, a new user is taken to a static screen explaining the steps to come in building a user profile. The user continues by pressing the appropriate button.
+* The user is prompted to enter name, home province, weight (kg), height (cm), age (years) and sex. These are incorporated into user profile under **actorName** (string), **actorHomeProvince** (integer), **weight** (double), **height** (double), **age** (integer)
 
+HomeProvince: 
+1=Alberta
+2=British Columbia
+3=Manitoba
+4=New Brunswick
+5=Newfoundland and Labrador
+6=Nova Scotia
+7=Ontario
+8=Prince Edward Island
+9=Quebec
+10=Saskatchewan
+11=Northwest Territories
+12=Nunavut
+13=Yukon
 
 
 # US#4.1: User Build Profile (recurring)
