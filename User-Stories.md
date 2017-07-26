@@ -24,7 +24,9 @@
 # US#4: User Build Profile (static)
 
 * After Signup, a new user is taken to a static screen explaining the steps to come in building a user profile. The user continues by pressing the appropriate button.
-* The user is prompted to enter name, home province, weight (kg), height (cm), age (years) and sex. These are incorporated into user profile under **actorName** (string), **actorHomeProvince** (integer), **weight** (double), **height** (double), **age** (integer)
+* The user is prompted to enter name, home province, weight (kg), height (cm), age (years) and sex. These are incorporated into user profile under **actorName** (string), **actorHomeProvince** (integer), **weight** (double), **height** (double), **age** (integer), and **sex** (boolean).
+* The user is prompted to enter an estimated **physicalActivityLevel**. This is an integer and estimates moderate intensity, dynamic physical exercise in min/week.
+* The user is prompted to visit https://www.projectbiglife.ca/sodium/ and calculate their daily sodium intake. They return to the app and enter an estimated **dailySodiumIntake**. This is an integer that estimate daily sodium in milligrams.  
 
 HomeProvince: 
 1=Alberta
@@ -41,6 +43,7 @@ HomeProvince:
 12=Nunavut
 13=Yukon
 
+Sex: 0=female 1=male
 
 # US#4.1: User Build Profile (recurring)
 
