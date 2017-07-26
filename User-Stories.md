@@ -47,9 +47,10 @@ Sex: 0=female 1=male
 
 # US#4.1: User Chooses Goal
 * The user's physicalActivityLevel and dailySodiumIntake are compared to the recommended amounts based on age and sex. 
-  ** If user's physicalActivityLevel is **less than** the recommended amount, provide "Exercise More" as option.
-
-
+  * If user's physicalActivityLevel is **less than** the recommended amount, provide "Exercise More" as option.
+  * If user's dailySodiumIntake is **more than** the recommended amount, provided "Reduce Sodium Intake" as option.
+  * Else, provide message that user currently meets recommended amount of exercise and sodium intake, but can choose a goal to continue to work on. Provide both options. 
+* User chooses one goal from available options.
 
 Recommended Daily Sodium based on age: 
 Adults 14-50 years	1500 mg/day
