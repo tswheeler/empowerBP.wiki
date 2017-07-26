@@ -30,24 +30,37 @@
 
 _HomeProvince_:  
   
- 
 1=Alberta
+  
 2=British Columbia
+  
 3=Manitoba
+  
 4=New Brunswick
+  
 5=Newfoundland and Labrador
+  
 6=Nova Scotia
+  
 7=Ontario
+  
 8=Prince Edward Island
+  
 9=Quebec
+  
 10=Saskatchewan
+  
 11=Northwest Territories
+  
 12=Nunavut
+  
 13=Yukon
 
 _Sex_:
   
-0=female 1=male
+0=female 
+  
+1=male
 
 # US#4.1: User Chooses Goal
 * The user's physicalActivityLevel and dailySodiumIntake are compared to the recommended amounts based on age and sex. 
@@ -59,13 +72,15 @@ _Sex_:
 _Recommended Daily Sodium based on age_: 
   
 
-Adults 14-50 years	1500 mg/day
-Older adults 51-70 years	1300 mg/day
-Older adults over 70 years	1200 mg/day
+Adults 14-50 years – 1500 mg/day
+  
+Older adults 51-70 years – 1300 mg/day
+  
+Older adults over 70 years – 1200 mg/day
 
 _Recommended Physical Activity Level_: 
   
-For Adults 18+      150 minutes
+For Adults 18+ – 150 minutes
 
 
 # US#4.2: User Build Profile (recurring)
