@@ -45,7 +45,10 @@ HomeProvince:
 
 Sex: 0=female 1=male
 
-# US#4.1: User Build Profile (recurring)
+# US#4.1: User Chooses Goal
+* The user's 
+
+# US#4.2: User Build Profile (recurring)
 
 # US#5: Notify User of Tasks
 
