@@ -46,7 +46,19 @@ HomeProvince:
 Sex: 0=female 1=male
 
 # US#4.1: User Chooses Goal
-* The user's 
+* The user's physicalActivityLevel and dailySodiumIntake are compared to the recommended amounts based on age and sex. 
+  ** If user's physicalActivityLevel is **less than** the recommended amount, provide "Exercise More" as option.
+
+
+
+Recommended Daily Sodium based on age: 
+Adults 14-50 years	1500 mg/day
+Older adults 51-70 years	1300 mg/day
+Older adults over 70 years	1200 mg/day
+
+Recommended Physical Activity Level: 
+For Adults 18+      150 minutes
+
 
 # US#4.2: User Build Profile (recurring)
 
