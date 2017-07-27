@@ -103,7 +103,17 @@ For Adults 18+ – 150 minutes
 
 * All InterventionItems which have a **MostCommonBCT** associated with the User's **second lowest** (COMBConstruct)Score get _appropriatenessScore_ +10(x+1)
   * **CommonBCT** associated with User's **second lowest** Score get +10(x+1)
-  * where x= -(COMBscore – next lowest COMB score) 
+  * where x= -(COMBscore – next lowest COMB score)
+
+* This continues until
+
+* All InterventionItems which have a **MostCommonBCT** associated with the User's **highest** (COMBConstruct)Score get _appropriatenessScore_ +1
+  * **CommonBCT** associated with User's **highest** Score get +0
+
+* If tie: Automatic Motivation > Reflexive Motivation > Physical Opportunity > Social Opportunity > Psychological Capability > Physical Capability
+
+* COMBConstructs are related to InterventionItems as such: ![](http://imgur.com/iNUKJpL)
+ 
 
 
 # US#6: Notify User of Resourse
