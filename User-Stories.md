@@ -85,9 +85,18 @@ For Adults 18+ – 150 minutes
 
 # US#4.2: User Build Profile (recurring)
 
-** User is now provided static set of AssessmentItems relating to InterventionGoal
+* User is now provided static set of AssessmentItems relating to InterventionGoal
+* User rates each AssessmentItem on a scale of 1-5
+* AssessmentItems are totalled based on COMB construct (three AssessmentItems per COMBConstruct); this score is an integer that is assigned to a user's profile
+  * e.g. Sum of scores for three AssessmentItems for COMBConstruct AutomaticMotivation is assigned to AutomaticMotivationScore
+* This is repeated for all six COMBConstructs
+* User is congratulated for finishing the profile building and given instructions of how app will work (static)
+* User is taken to Home page
 
-# US#5: Notify User of Tasks
+# US#5.1: Determine User Tasks
+* Initiated whenever a user completes the recurring profile (either new user or when user repeats profile in two weeks
+* 
+
 
 # US#6: Notify User of Resourse
 
