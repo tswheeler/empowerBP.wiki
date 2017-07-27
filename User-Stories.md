@@ -120,6 +120,8 @@ For Adults 18+ – 150 minutes
 ![](http://imgur.com/iNUKJpL.png)
  
 # US#5.2: Notify User of InterventionItem
+* If it is a new day or if user has just completed recurring profile build 
+* And if user has _less than or equal to five_ incomplete InterventionItems at present
 * System will select InterventionItem with highest appropriatenessScore
   * If InterventionItem has been already provided to user within canRepeat time (in weeks), then system will select next Item
   * If InterventionItem has not already been provided, then it is sent to user. 
