@@ -112,8 +112,17 @@ For Adults 18+ – 150 minutes
 
 * If tie: Automatic Motivation > Reflexive Motivation > Physical Opportunity > Social Opportunity > Psychological Capability > Physical Capability
 
-* COMBConstructs are related to InterventionItems as such: ![](http://imgur.com/iNUKJpL)
+* End result should be left with group of InterventionItems all ranked with score for appropriateness
  
+
+* COMBConstructs are related to InterventionItems as such: 
+  
+![](http://imgur.com/iNUKJpL.png)
+ 
+# US#5.2: Notify User of InterventionItem
+* System will select InterventionItem with highest appropriatenessScore
+  * If InterventionItem has been already provided to user within canRepeat time (in weeks), then system will select next Item
+  * If InterventionItem has not already been provided, then it is sent to user. 
 
 
 # US#6: Notify User of Resourse
