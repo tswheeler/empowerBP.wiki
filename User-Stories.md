@@ -96,10 +96,14 @@ For Adults 18+ – 150 minutes
 # US#5.1: Determine User InterventionItems
 * Initiated whenever a user completes the recurring profile (either new user or when user repeats profile in two weeks
 * Find all interventions that **match** user hasInterventionGoal and are **within bounds** of maximumUserAge, minimumUserAge, appropriateForLocation, and appropriateFor(COMBConstruct)
-  * All appropriate items get an appropriatenessScore of 1
-* All InterventionItems which have a **MostCommonBCT** associated with the User's **lowest** (COMBConstruct)Score get appropriatenessScore +11(x+1);  **CommonBCT** associated with User's **lowest** Score get +10(x+1); where x= -(COMBscore – next lowest COMB score) 
+  * All appropriate items get an _appropriatenessScore_ of 1
+* All InterventionItems which have a **MostCommonBCT** associated with the User's **lowest** (COMBConstruct)Score get _appropriatenessScore_ +11(x+1)
+  * **CommonBCT** associated with User's **lowest** Score get +10(x+1)
+  * where x= -(COMBscore – next lowest COMB score) 
 
-
+* All InterventionItems which have a **MostCommonBCT** associated with the User's **second lowest** (COMBConstruct)Score get _appropriatenessScore_ +10(x+1)
+  * **CommonBCT** associated with User's **second lowest** Score get +10(x+1)
+  * where x= -(COMBscore – next lowest COMB score) 
 
 
 # US#6: Notify User of Resourse
