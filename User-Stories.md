@@ -67,7 +67,7 @@ _Sex_:
   * If user's physicalActivityLevel is **less than** the recommended amount, provide "Exercise More" as option.
   * If user's dailySodiumIntake is **more than** the recommended amount, provided "Reduce Sodium Intake" as option.
   * Else, provide message that user currently meets recommended amount of exercise and sodium intake, but can choose a goal to continue to work on. Provide both options. 
-* User chooses one AssessmentGoal from available options.
+* User chooses one InterventionGoal from available options.
 
 _Recommended Daily Sodium based on age_: 
   
@@ -93,9 +93,13 @@ For Adults 18+ – 150 minutes
 * User is congratulated for finishing the profile building and given instructions of how app will work (static)
 * User is taken to Home page
 
-# US#5.1: Determine User Tasks
+# US#5.1: Determine User InterventionItems
 * Initiated whenever a user completes the recurring profile (either new user or when user repeats profile in two weeks
-* 
+* Find all interventions that **match** user hasInterventionGoal and are **within bounds** of maximumUserAge, minimumUserAge, appropriateForLocation, and appropriateFor(COMBConstruct)
+  * All appropriate items get an appropriatenessScore of 1
+* All InterventionItems which have a **MostCommonBCT** associated with the User's **lowest** (COMBConstruct)Score get appropriatenessScore +11(x+1);  **CommonBCT** associated with User's **lowest** Score get +10(x+1); where x= -(COMBscore – next lowest COMB score) 
+
+
 
 
 # US#6: Notify User of Resourse
